@@ -1,0 +1,25 @@
+body {
+    background-color: brown;
+}
+
+header {
+    background-color: blue;
+    text-align: center;
+    color: white;
+    border-radius: 15px;
+}
+.box{
+    width: 7700px;
+    height: 800px;
+    background-color: bisque;
+}
+.xz{
+    width: 500px;
+    height: 500px;
+    background-color: white;
+}
+.card{
+    width: 100px;
+    height: 100px;
+    
+}
